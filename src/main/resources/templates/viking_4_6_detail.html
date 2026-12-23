@@ -1,12 +1,18 @@
 <!DOCTYPE HTML>
-<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:fragment="card(model)">
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" th:fragment="card(model)"
+      th:with="canonical=|https://dmboat.ru/viking_4_6_${#strings.toLowerCase(model)}|,
+               description=${model == 'BR' ? 'Viking 4.6 BR — алюминиевая лодка для отдыха на воде. Корпус 4,63 м, до 5 человек, мотор до 70 л.с. Комплектации Стандарт и Расширенная.' : 'Viking 4.6 F — алюминиевая лодка для рыбалки. Корпус 4,63 м, до 5 человек, мотор до 70 л.с. Комплектации Стандарт и Расширенная.'},
+               cover=${model == 'BR' ? '/images/viking_4_6/br_zagl.png' : '/images/viking_4_6/photo22.png'}">
 <head>
-  <title th:text="|Viking 4.6 ${model}|">Viking 4.6</title>
+  <title th:text="|Лодка Viking 4.6 ${model} — комплектации и цены| + ' | DMBoats'">Лодка Viking 4.6</title>
+  <meta name="description" th:content="${description}">
+  <link rel="canonical" th:href="${canonical}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/boat-card.css">
   <link rel="stylesheet" href="/css/viking_4_6_detail.css">
 </head>
 <body>
@@ -45,7 +51,8 @@
     </nav>
 </header>
 
-<main>
+<main itemscope itemtype="https://schema.org/Product">
+<link itemprop="url" th:href="${canonical}">
 <div class="container-fluid main-container py-5">
 
   <div class="left-container">
@@ -66,20 +73,24 @@
       </button>
     </div>
 
-    <div class="photo-block">
-      <img src="/images/viking_4_6/v_4_6_f_size.jpg" alt="Габариты лодки Viking 4.6">
-    </div>
+    <figure class="photo-block">
+      <img src="/images/viking_4_6/v_4_6_f_size.jpg" alt="Схема габаритов Viking 4.6 F" width="1280" height="700">
+      <figcaption class="mt-2 text-center" th:text="${model == 'BR'} ? 'Справочная схема Viking 4.6 F. Габариты версии BR указаны в таблице характеристик.' : 'Схема габаритов Viking 4.6 F'">
+        Схема габаритов Viking 4.6 F
+      </figcaption>
+    </figure>
   </div>
 
   <div class="right-container">
-    <div class="carousel-text">
-      <h1 class="h2" th:text="|Лодка Viking 4.6 ${model} с мотором|">Лодка Viking 4.6 с мотором</h1>
-      <p class="h3 starting-price">от 1.200.000 рублей</p>
-      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#requestModal">Оставить заявку</button>
-    </div>
+    <div th:replace="~{fragments/boat-card :: intro(|Лодка Viking 4.6 ${model} с мотором|, ${description}, ${cover}, |от ${#numbers.formatInteger(viking46Prices.standardToyama, 1, 'WHITESPACE')} ₽|)}"></div>
 
-    <div class="mt-4">
-      <table class="specifications" aria-label="Характеристики лодки">
+    <p class="mt-3">Стартовая цена указана за комплектацию «Стандарт» с мотором Toyama.
+      <a href="/viking_4_6#comparison">Сравнить Viking 4.6 F и 4.6 BR</a>.
+    </p>
+
+    <section class="mt-4" aria-labelledby="specifications-title">
+      <h2 class="h4" id="specifications-title">Характеристики лодки</h2>
+      <table class="specifications" aria-labelledby="specifications-title">
         <tbody>
         <tr><th scope="row">Длина наибольшая, м</th><td>5,0</td></tr>
         <tr><th scope="row">Длина по корпусу, м</th><td>4,63</td></tr>
@@ -101,7 +112,7 @@
         <tr><th scope="row">Объём топливного бака, л</th><td>55</td></tr>
         </tbody>
       </table>
-    </div>
+    </section>
   </div>
 </div>
 
@@ -161,13 +172,15 @@
   </div>
 </div>
 
-<div class="container-fluid package-grid my-3">
+<section class="container-fluid my-3" aria-labelledby="boat-packages">
+  <h2 id="boat-packages" th:text="|Комплектации и цены Viking 4.6 ${model}|">Комплектации и цены Viking 4.6</h2>
+  <div class="package-grid">
 
   <div class="package-card rich-package">
     <div class="my-3 py-3">
-      <h2 class="display-5">Комплектация "Расширенная"</h2>
+      <h3 class="h2">Комплектация «Расширенная»</h3>
 
-      <img src="/images/viking_4_6/photo20.png" alt="Viking 4.6 BR" class="package-photo my-3" loading="lazy">
+      <img src="/images/viking_4_6/photo20.png" class="package-photo my-3" width="1920" height="1080" alt="" loading="lazy">
 
       <ul id="rich-package-list">
         <li id="rich-item1">
@@ -313,17 +326,17 @@
         </li>
       </ul>
 
-      <p class="price_comp">Цена c мотором Toyama 1.400.000 руб.</p>
-      <p class="price_comp">Цена c мотором Mercury 1.600.000 руб.</p>
+      <p th:replace="~{fragments/boat-card :: offer('Расширенная', 'Toyama', ${viking46Prices.extendedToyama})}"></p>
+      <p th:replace="~{fragments/boat-card :: offer('Расширенная', 'Mercury', ${viking46Prices.extendedMercury})}"></p>
 
     </div>
   </div>
 
   <div class="package-card poor-package">
     <div class="my-3 py-3">
-      <h2>Комплектация "Стандарт"</h2>
+      <h3 class="h2">Комплектация «Стандарт»</h3>
 
-      <img src="/images/viking_4_6/photo21.png" alt="Viking 4.6 F" class="package-photo my-3" loading="lazy">
+      <img src="/images/viking_4_6/photo21.png" class="package-photo my-3" width="1920" height="1080" alt="" loading="lazy">
 
       <ul id="poor-package-list">
         <li id="poor-item1">
@@ -542,19 +555,21 @@
         </li>
 
       </ul>
-      <p class="price_comp">Цена c мотором Toyama 1.200.000 руб.</p>
-      <p class="price_comp">Цена c мотором Mercury 1.400.000 руб.</p>
+      <p th:replace="~{fragments/boat-card :: offer('Стандарт', 'Toyama', ${viking46Prices.standardToyama})}"></p>
+      <p th:replace="~{fragments/boat-card :: offer('Стандарт', 'Mercury', ${viking46Prices.standardMercury})}"></p>
 
     </div>
   </div>
-</div>
+  </div>
+</section>
 
-<section class="container my-4" aria-label="Фотогалерея">
+<section class="container my-4" aria-labelledby="boat-gallery">
+  <h2 id="boat-gallery">Фотографии лодок серии Viking 4.6</h2>
   <div class="row row-cols-1 row-cols-md-3 g-3">
     <div class="col" th:each="photo, item : ${model == 'BR' ? {'gal1.png', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'gal16.png', 'photo6.jpg', 'gal15.png', 'gal14.png', 'gal13.png', 'gal12.png', 'gal11.png', 'gal10.png'} : {'gal1.png', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'photo5.jpg', 'photo6.jpg', 'photo7.jpg', 'photo8.jpg', 'photo9.jpg', 'photo10.jpg', 'photo11.jpg', 'photo12.jpg'}}">
       <a th:href="@{/images/viking_4_6/{file}(file=${photo})}">
         <img class="gallery-photo" th:src="@{/images/viking_4_6/{file}(file=${photo})}"
-             th:alt="|Viking 4.6 ${model}, фото ${item.count}|" loading="lazy">
+             th:alt="|Лодка серии Viking 4.6, фото ${item.count}|" loading="lazy">
       </a>
     </div>
   </div>
@@ -575,7 +590,7 @@
 <footer class="footer">
     <div class="container footer-content">
         <div class="social-links">
-            <a href="https://www.avito.ru/user/5319823908fac220704d44c2254e2af7/profile/all?id=5025578942&iid=5025578942&src=messenger&page_from=from_item_messenger&sellerId=5319823908fac220704d44c2254e2af7" target="_blank">
+            <a href="https://www.avito.ru/brands/i245326486/all?sellerId=fc10e405bd87eba527ce803827d7b806" target="_blank">
                 <img src="/images/avito_logo.png" alt="" width="60" height="40">
                 Avito
             </a>

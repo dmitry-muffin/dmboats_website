@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<body>
+<div class="carousel-text" th:fragment="intro(name, description, photo, price)">
+    <meta itemprop="brand" content="Viking">
+    <link itemprop="image" th:href="@{${photo}}">
+    <h1 class="h2" itemprop="name" th:text="${name}">Лодка Viking</h1>
+    <p itemprop="description" th:text="${description}"></p>
+    <p class="h3 starting-price" th:text="${price}"></p>
+    <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#requestModal">
+        Оставить заявку
+    </button>
+</div>
+
+<p class="price_comp" th:fragment="offer(packageName, motor, price)"
+   itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+    <meta itemprop="name" th:content="|${packageName}, мотор ${motor}|">
+    <meta itemprop="priceCurrency" content="RUB">
+    Цена с мотором <span th:text="${motor}"></span>
+    <meta itemprop="price" th:content="${price}">
+    <span th:text="${#numbers.formatInteger(price, 1, 'WHITESPACE')}"></span>&nbsp;руб.
+</p>
+</body>
+</html>

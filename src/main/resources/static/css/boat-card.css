@@ -1,0 +1,22 @@
+.carousel-text {
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+
+.carousel-text .h2,
+.starting-price {
+    padding-bottom: 15px;
+}
+
+.starting-price {
+    color: firebrick;
+}
+
+.specifications {
+    width: 100%;
+}
+
+.specifications th,
+.specifications td {
+    padding: 5px 10px;
+}

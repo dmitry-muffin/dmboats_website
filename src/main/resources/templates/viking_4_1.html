@@ -1,7 +1,10 @@
 <!DOCTYPE HTML>
-<html lang="ru">
+<html lang="ru" xmlns:th="http://www.thymeleaf.org"
+      th:with="description='Viking 4.1 — многоцелевая алюминиевая лодка для рыбалки, отдыха и рабочих задач. Длина корпуса 4,18 м, вместимость 4 человека, максимальная мощность мотора 30 л.с.'">
 <head>
-    <title>Viking 4.1</title>
+    <title>Лодка Viking 4.1 — характеристики и цена | DMBoats</title>
+    <meta name="description" th:content="${description}">
+    <link rel="canonical" href="https://dmboat.ru/viking_4_1">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -9,6 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;700&display=swap" rel="stylesheet">
     <!--  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">-->
 
+    <link rel="stylesheet" href="/css/boat-card.css">
     <style>
         /* Применяем шрифт Exo 2 */
         body, .nav-link {
@@ -49,39 +53,13 @@
             flex: 0 0 39%;
         }
 
-        .carousel-text {
-            margin-top: 20px;
-            padding-bottom: 10px;
-        }
-
         .photo-block {
             margin-top: var(--carousel-photo-spacing);
-            height: 500px;
-            display: flex;
         }
 
         .photo-block img {
             width: 100%;
-            height: 100%; /* Фото занимает весь блок */
-            object-fit: contain; /* Сохраняем соотношение сторон, подстраиваясь под блок */
-        }
-
-        .tablepress {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        .tablepress td {
-            padding: 5px 10px;
-            border: none;
-        }
-
-        .tablepress .column-1 {
-            font-weight: bold;
-        }
-
-        .tablepress .column-2 {
-            font-weight: normal;
+            height: auto;
         }
 
         .footer {
@@ -381,7 +359,8 @@
     </div>
 </header>
 
-<!-- Основная секция с каруселью и фото -->
+<main itemscope itemtype="https://schema.org/Product">
+    <link itemprop="url" href="https://dmboat.ru/viking_4_1">
 <div class="container-fluid main-container py-5">
 
     <!-- Левая часть: карусель и фото -->
@@ -390,16 +369,16 @@
         <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="/images/viking_4_1/41_8.jpg" class="d-block w-100" alt="Фото 1">
+                    <img src="/images/viking_4_1/41_8.jpg" class="d-block w-100" alt="Лодка Viking 4.1, вид 1">
                 </div>
                 <div class="carousel-item">
-                    <img src="/images/viking_4_1/41_1.jpg" class="d-block w-100" alt="Фото 2">
+                    <img src="/images/viking_4_1/41_1.jpg" class="d-block w-100" alt="Лодка Viking 4.1, вид 2">
                 </div>
                 <div class="carousel-item">
-                    <img src="/images/viking_4_1/41_2.jpg" class="d-block w-100" alt="Фото 3">
+                    <img src="/images/viking_4_1/41_2.jpg" class="d-block w-100" alt="Лодка Viking 4.1, вид 3">
                 </div>
                 <div class="carousel-item">
-                    <img src="/images/viking_4_1/41_6.jpg" class="d-block w-100" alt="Фото 4">
+                    <img src="/images/viking_4_1/41_6.jpg" class="d-block w-100" alt="Лодка Viking 4.1, вид 4">
                 </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
@@ -410,79 +389,82 @@
             </button>
         </div>
 
-        <!-- Фото под каруселью -->
-        <div class="photo-block">
-            <img src="/images/viking_4_1/41_7.jpg" alt="Фото лодки Viking 4.6" class="img-fluid">
-        </div>
+        <figure class="photo-block">
+            <img src="/images/viking_4_1/41_7.jpg" alt="Вид лодки Viking 4.1 сверху"
+                 width="826" height="361" class="img-fluid">
+            <figcaption class="text-center">
+                Габариты Viking 4.1: длина 4,45 м, ширина 1,77 м. Длина корпуса 4,18 м.
+            </figcaption>
+        </figure>
     </div>
 
     <!-- Правая часть: текст, кнопка и таблица -->
     <div class="right-container">
-        <div class="carousel-text">
-            <h2 style="padding-bottom: 15px"> Лодка Viking 4.1 с мотором</h2>
-            <h3 style="padding-bottom: 15px; color: firebrick"> Цена по запросу </h3>
-            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#requestModal">Оставить заявку
-            </button>
-        </div>
+        <div th:replace="~{fragments/boat-card :: intro('Лодка Viking 4.1 с мотором', ${description}, '/images/viking_4_1/41_8.jpg', 'Цена по запросу')}"></div>
 
-        <div class="table-container mt-4">
-            <table id="tablepress-8" class="tablepress tablepress-id-8 tablepress-responsive">
+        <section class="mt-4" aria-labelledby="specifications-title">
+            <h2 class="h4" id="specifications-title">Характеристики лодки</h2>
+            <table class="specifications" aria-labelledby="specifications-title">
                 <tbody>
                 <tr>
-                    <td class="column-1">Длина по корпусу, м</td>
-                    <td class="column-2">4,18</td>
+                    <th scope="row">Длина по корпусу, м</th>
+                    <td>4,18</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Длина габаритная, м</td>
-                    <td class="column-2">4,45</td>
+                    <th scope="row">Длина габаритная, м</th>
+                    <td>4,45</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Ширина габаритная, м</td>
-                    <td class="column-2">1,77</td>
+                    <th scope="row">Ширина габаритная, м</th>
+                    <td>1,77</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Высота борта на миделе, м</td>
-                    <td class="column-2">0,78</td>
+                    <th scope="row">Высота борта на миделе, м</th>
+                    <td>0,78</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Килеватость на транце, град.</td>
-                    <td class="column-2">12</td>
+                    <th scope="row">Килеватость на транце, град.</th>
+                    <td>12</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Килеватость на миделе, град.</td>
-                    <td class="column-2">16,5</td>
+                    <th scope="row">Килеватость на миделе, град.</th>
+                    <td>16,5</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Материал корпуса</td>
-                    <td class="column-2">АМг5</td>
+                    <th scope="row">Материал корпуса</th>
+                    <td>АМг5</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Толщина днищевых листов, мм</td>
-                    <td class="column-2">2,5</td>
+                    <th scope="row">Толщина днищевых листов, мм</th>
+                    <td>2,5</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Толщина бортовых листов, мм</td>
-                    <td class="column-2">2</td>
+                    <th scope="row">Толщина бортовых листов, мм</th>
+                    <td>2</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Скорость ПЛМ TOYAMA 9.9 (винт 9 1/4x11)</td>
-                    <td class="column-2">1 чел – 39 км/ч, 2 чел – 33 км/ч, 3 чел – 32 км/ч</td>
+                    <th scope="row">Максимальная мощность подвесного мотора, л.с.</th>
+                    <td>30</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Скорость ПЛМ YAMAHA 30 (винт 9 7/8x14)</td>
-                    <td class="column-2">1 чел – 50 км/ч, 2 чел – 43 км/ч, 3 чел – 42 км/ч</td>
+                    <th scope="row">Скорость ПЛМ TOYAMA 9.9 (винт 9 1/4x11)</th>
+                    <td>1 чел – 39 км/ч, 2 чел – 33 км/ч, 3 чел – 32 км/ч</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Грузоподъемность, кг</td>
-                    <td class="column-2">400</td>
+                    <th scope="row">Скорость ПЛМ YAMAHA 30 (винт 9 7/8x14)</th>
+                    <td>1 чел – 50 км/ч, 2 чел – 43 км/ч, 3 чел – 42 км/ч</td>
                 </tr>
                 <tr>
-                    <td class="column-1">Пассажировместимость, чел</td>
-                    <td class="column-2">4</td>
+                    <th scope="row">Грузоподъемность, кг</th>
+                    <td>400</td>
+                </tr>
+                <tr>
+                    <th scope="row">Пассажировместимость, чел</th>
+                    <td>4</td>
                 </tr>
                 </tbody>
             </table>
-        </div>
+        </section>
 
     </div>
 </div>
@@ -529,124 +511,108 @@
 </div>
 
 
-<!-- Текстовое поле перед фотоплиткой -->
+<section class="container my-4" aria-labelledby="boat-use-title">
+    <h2 id="boat-use-title">Назначение и цена Viking 4.1</h2>
+    <p>Viking 4.1 подходит для рыбалки, отдыха, поездок по воде и сопровождения спортсменов.
+        Длина корпуса составляет 4,18 м, габаритная длина — 4,45 м.</p>
+    <p>Цена Viking 4.1 рассчитывается по запросу. Уточнить состав комплекта и стоимость
+        можно через форму заявки или в <a href="/about">отделе продаж</a>.</p>
+</section>
 
-<div class="container my-4">
-    <div class="text-center">
-        <h3>О лодке Viking 4.1</h3>
-        <p>Многоцелевая лодка VIKING-4.1 универсальное решение для отдыха, путешествий, рыбной ловли, охоты,
-            патрулирования, тренерского сопровождения спортсменов, гребцов.
-        </p>
-
-        <p>Отсутствие регистрации и возможность управления без прав для лодок с мотором до 10 л.с. позволяет
-            использовать
-            нашу лодку, как в личных целях, так и глемпингам, рыболовным и охотничьим базам практически любому
-            пользователю.
-        </p>
-
-        <p>
-        Максимальная разрешенная мощность ПЛМ - 30 л.с.. В лодке комфортно могут разместиться 4 человека с необходимым
-        снаряжением, широкая центральна банка.
-        </p>
-    </div>
-</div>
-
-
-<!-- Плитка с фотографиями под блоком с комплектациями -->
-<
-<div class="container my-4">
+<section class="container my-4" aria-labelledby="boat-gallery">
+    <h2 id="boat-gallery">Фотографии Viking 4.1</h2>
     <div class="row">
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_1.jpg" data-lightbox="gallery" data-title="Фотография 1">
+            <a href="/images/viking_4_1/41_1.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_1.jpg"
-                        srcset="/images/viking_4_1/41_1.jpg 1200w, /images/viking_4_1/41_1.jpg 800w, /images/viking_4_1/41_1.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 1">
+                        alt="Лодка Viking 4.1, фото 1">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_2.jpg" data-lightbox="gallery" data-title="Фотография 2">
+            <a href="/images/viking_4_1/41_2.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_2.jpg"
-                        srcset="/images/viking_4_1/41_2.jpg 1200w, /images/viking_4_1/41_2.jpg 800w, /images/viking_4_1/41_2.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 2">
+                        alt="Лодка Viking 4.1, фото 2">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_6.jpg" data-lightbox="gallery" data-title="Фотография 3">
+            <a href="/images/viking_4_1/41_6.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_6.jpg"
-                        srcset="/images/viking_4_1/41_6.jpg 1200w, /images/viking_4_1/41_6.jpg 800w, /images/viking_4_1/41_6.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 3">
+                        alt="Лодка Viking 4.1, фото 3">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_3.jpg" data-lightbox="gallery" data-title="Фотография 4">
+            <a href="/images/viking_4_1/41_3.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_3.jpg"
-                        srcset="/images/viking_4_1/41_3.jpg 1200w, /images/viking_4_1/41_3.jpg 800w, /images/viking_4_1/41_3.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 4">
+                        alt="Лодка Viking 4.1, фото 4">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_4.jpg" data-lightbox="gallery" data-title="Фотография 5">
+            <a href="/images/viking_4_1/41_4.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_4.jpg"
-                        srcset="/images/viking_4_1/41_4.jpg 1200w, /images/viking_4_1/41_4.jpg 800w, /images/viking_4_1/41_4.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 5">
+                        alt="Лодка Viking 4.1, фото 5">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_5.jpg" data-lightbox="gallery" data-title="Фотография 6">
+            <a href="/images/viking_4_1/41_5.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_5.jpg"
-                        srcset="/images/viking_4_1/41_5.jpg 1200w, /images/viking_4_1/41_5.jpg 800w, /images/viking_4_1/41_5.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 6">
+                        alt="Лодка Viking 4.1, фото 6">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_9.jpg" data-lightbox="gallery" data-title="Фотография 5">
+            <a href="/images/viking_4_1/41_9.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_9.jpg"
-                        srcset="/images/viking_4_1/41_9.jpg 1200w, /images/viking_4_1/41_9.jpg 800w, /images/viking_4_1/41_9.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 7">
+                        alt="Лодка Viking 4.1, фото 7">
             </a>
         </div>
         <div class="col-md-4 mb-3">
-            <a href="/images/viking_4_1/41_10.jpg" data-lightbox="gallery" data-title="Фотография 6">
+            <a href="/images/viking_4_1/41_10.jpg">
                 <img
                         loading="lazy"
                         src="/images/viking_4_1/41_10.jpg"
-                        srcset="/images/viking_4_1/41_10.jpg 1200w, /images/viking_4_1/41_10.jpg 800w, /images/viking_4_1/41_10.jpg 400w"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+
+
                         class="img-fluid rounded"
-                        alt="Фотография 8">
+                        alt="Лодка Viking 4.1, фото 8">
             </a>
         </div>
 
     </div>
-</div>
+</section>
 
 <div class="container my-4">
     <div class="row">
@@ -663,12 +629,14 @@
     </div>
 </div>
 
+</main>
+
 <!-- Нижний блок -->
 <footer class="footer">
     <div class="container d-flex justify-content-between align-items-center">
         <!-- Левые плитки -->
         <div class="links d-flex">
-            <a href="https://www.avito.ru/user/5319823908fac220704d44c2254e2af7/profile/all?id=5025578942&iid=5025578942&src=messenger&page_from=from_item_messenger&sellerId=5319823908fac220704d44c2254e2af7"
+            <a href="https://www.avito.ru/brands/i245326486/all?sellerId=fc10e405bd87eba527ce803827d7b806"
                target="_blank">
                 <img src="/images/avito_logo.png" alt="Avito">
                 <div>Avito</div>
@@ -691,35 +659,6 @@
 </footer>
 
 <script src="/js/contact-form.js" defer></script>
-<script>
-    // Находим оба списка
-    const richPackageList = document.querySelector("#rich-package-list");
-    const poorPackageList = document.querySelector("#poor-package-list");
-
-    // Добавляем обработчики событий для пунктов богатой комплектации
-    richPackageList.querySelectorAll("details").forEach((richDetail, index) => {
-        richDetail.addEventListener("toggle", () => {
-            const poorDetail = poorPackageList.querySelectorAll("details")[index];
-            if (richDetail.open) {
-                poorDetail.open = true;
-            } else {
-                poorDetail.open = false;
-            }
-        });
-    });
-
-    // Добавляем обработчики событий для пунктов бедной комплектации
-    poorPackageList.querySelectorAll("details").forEach((poorDetail, index) => {
-        poorDetail.addEventListener("toggle", () => {
-            const richDetail = richPackageList.querySelectorAll("details")[index];
-            if (poorDetail.open) {
-                richDetail.open = true;
-            } else {
-                richDetail.open = false;
-            }
-        });
-    });
-</script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         crossorigin="anonymous"></script>
 
