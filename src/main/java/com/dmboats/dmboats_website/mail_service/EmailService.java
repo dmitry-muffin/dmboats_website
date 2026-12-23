@@ -1,12 +1,13 @@
 package com.dmboats.dmboats_website.mail_service;
 
-import com.dmboats.dmboats_website.mail_service.ContactFormDto;
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.MimeMessage;
 import lombok.RequiredArgsConstructor;
+import org.springframework.mail.MailPreparationException;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.stereotype.Service;
+import org.springframework.util.StringUtils;
 
 @Service
 @RequiredArgsConstructor
@@ -14,35 +15,34 @@ public class EmailService {
 
     private final JavaMailSender mailSender;
 
-    // Метод для отправки email
     public void sendEmail(ContactFormDto contactForm) {
         try {
-            // Создание MIME-сообщения
             MimeMessage mimeMessage = mailSender.createMimeMessage();
             MimeMessageHelper helper = new MimeMessageHelper(mimeMessage, false, "UTF-8");
+            helper.setFrom("dmboats_mail_service@mail.ru");
+            helper.setTo("zgi1960@mail.ru");
+            helper.setSubject("Новая заявка: " + contactForm.getService().replaceAll("[\\p{Cntrl}]", " "));
 
-
-            // Установка параметров письма
-            helper.setFrom("dmboats_mail_service@mail.ru"); // Адрес отправителя
-            helper.setTo("zgi1960@mail.ru"); // Адрес получателя
-            helper.setSubject("Новая заявка на лодку Viking 4.6: " + contactForm.getService()); // Тема письма
-
-            // Установка текста письма в HTML-формате
-            String messageContent = String.format(
-                    "<p>Комплектация: %s</p><p>Имя отправителя: %s</p><p>Телефон: %s</p><p>Email: %s</p><p>Город: %s</p>",
+            helper.setText("""
+                    Комплектация: %s
+                    Имя отправителя: %s
+                    Телефон: %s
+                    Email: %s
+                    Город: %s
+                    """.formatted(
                     contactForm.getService(),
                     contactForm.getName(),
-                    contactForm.getPhone() != null ? contactForm.getPhone() : "Не указан",
-                    contactForm.getEmail() != null ? contactForm.getEmail() : "Не указан",
-                    contactForm.getCity() != null ? contactForm.getCity() : "Не указан"
-            );
-
-            helper.setText(messageContent, true);
-
-            // Отправка письма
+                    displayValue(contactForm.getPhone()),
+                    displayValue(contactForm.getEmail()),
+                    displayValue(contactForm.getCity())
+            ));
             mailSender.send(mimeMessage);
-        } catch (MessagingException e) {
-            throw new RuntimeException("Ошибка при отправке письма: " + e.getMessage(), e);
+        } catch (MessagingException exception) {
+            throw new MailPreparationException("Не удалось подготовить письмо с заявкой", exception);
         }
+    }
+
+    private static String displayValue(String value) {
+        return StringUtils.hasText(value) ? value : "Не указан";
     }
 }

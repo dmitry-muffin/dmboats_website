@@ -1,0 +1,163 @@
+.main-container,
+.package-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.left-container,
+.right-container {
+    min-width: 0;
+}
+
+.carousel-item img,
+.package-photo,
+.gallery-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.carousel-item img {
+    max-height: 600px;
+    border-radius: 5px;
+}
+
+.photo-block {
+    margin-top: 20px;
+}
+
+.photo-block img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.carousel-text {
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+
+.carousel-text .h2,
+.starting-price {
+    padding-bottom: 15px;
+}
+
+.starting-price {
+    color: firebrick;
+}
+
+.specifications {
+    width: 100%;
+}
+
+.specifications th,
+.specifications td {
+    padding: 5px 10px;
+}
+
+.package-card {
+    min-width: 0;
+    padding: 16px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.rich-package {
+    color: #fff;
+    background: linear-gradient(145deg, #3b3b3b, #1f1f1f);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.poor-package {
+    color: #333;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.package-card h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.package-card ul {
+    padding-left: 0;
+    list-style: none;
+    text-align: left;
+}
+
+.package-card li {
+    margin-bottom: 10px;
+}
+
+.package-card summary {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.package-photo {
+    max-height: 300px;
+}
+
+.package-photo,
+.detail-photo {
+    border-radius: 15px;
+}
+
+.detail-photo {
+    display: block;
+    width: min(100%, 200px);
+    max-height: 200px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin: 0 auto 10px;
+}
+
+.gallery-photo {
+    border-radius: 5px;
+}
+
+.price_comp {
+    color: #d9534f;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.btn-primary {
+    --bs-btn-bg: #c9302c;
+    --bs-btn-border-color: #c9302c;
+    --bs-btn-hover-bg: #ac2925;
+    --bs-btn-hover-border-color: #ac2925;
+    --bs-btn-active-bg: #ac2925;
+    --bs-btn-active-border-color: #ac2925;
+
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+main iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 10px;
+}
+
+@media (min-width: 768px) {
+    .package-card {
+        padding: 48px;
+    }
+}
+
+@media (min-width: 1251px) {
+    .main-container {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+
+    .package-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

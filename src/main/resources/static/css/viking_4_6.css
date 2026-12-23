@@ -1,0 +1,48 @@
+.carousel-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.boat-options {
+    display: grid;
+    gap: 20px;
+    margin-block: 16px;
+    padding-inline: clamp(12px, 2.5vw, 36px);
+}
+
+.boat-option {
+    display: block;
+    padding: 32px 16px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+}
+
+.boat-option img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    margin-block: 16px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+@media (min-width: 1101px) {
+    .boat-options {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .boat-option {
+        padding: 64px 48px 32px;
+    }
+
+    .boat-option img {
+        max-height: 300px;
+    }
+}
