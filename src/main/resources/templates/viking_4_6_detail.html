@@ -2,7 +2,7 @@
 <html lang="ru" xmlns:th="http://www.thymeleaf.org" th:fragment="card(model)"
       th:with="canonical=|https://dmboat.ru/viking_4_6_${#strings.toLowerCase(model)}|,
                description=${model == 'BR' ? 'Viking 4.6 BR — алюминиевая лодка для отдыха на воде. Корпус 4,63 м, до 5 человек, мотор до 70 л.с. Комплектации Стандарт и Расширенная.' : 'Viking 4.6 F — алюминиевая лодка для рыбалки. Корпус 4,63 м, до 5 человек, мотор до 70 л.с. Комплектации Стандарт и Расширенная.'},
-               cover=${model == 'BR' ? '/images/viking_4_6/br_zagl.png' : '/images/viking_4_6/photo22.png'}">
+               cover=${model == 'BR' ? '/images/viking_4_6/br_zagl.webp' : '/images/viking_4_6/photo22.webp'}">
 <head>
   <title th:text="|Лодка Viking 4.6 ${model} — комплектации и цены| + ' | DMBoats'">Лодка Viking 4.6</title>
   <meta name="description" th:content="${description}">
@@ -41,7 +41,7 @@
         </ul>
 
         <a href="/" class="site-logo">
-            <img src="/images/logo.png" alt="Viking — главная" width="369" height="50">
+            <img src="/images/logo.webp" alt="Viking — главная" width="369" height="50">
         </a>
 
         <ul class="nav site-menu">
@@ -59,7 +59,7 @@
 
     <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel">
       <div class="carousel-inner">
-        <div class="carousel-item" th:each="photo, slide : ${model == 'BR' ? {'br_zagl.png', 'photo4.png', 'br2.png'} : {'photo22.png', 'photo2.jpg', 'photo3.jpg'}}" th:classappend="${slide.first} ? 'active'">
+        <div class="carousel-item" th:each="photo, slide : ${model == 'BR' ? {'br_zagl.webp', 'photo4-png.webp', 'br2.webp'} : {'photo22.webp', 'photo2.webp', 'photo3.webp'}}" th:classappend="${slide.first} ? 'active'">
           <img th:src="@{/images/viking_4_6/{file}(file=${photo})}" th:alt="|Viking 4.6 ${model}, фото ${slide.count}|">
         </div>
       </div>
@@ -74,7 +74,7 @@
     </div>
 
     <figure class="photo-block">
-      <img src="/images/viking_4_6/v_4_6_f_size.jpg" alt="Схема габаритов Viking 4.6 F" width="1280" height="700">
+      <img src="/images/viking_4_6/v_4_6_f_size.webp" alt="Схема габаритов Viking 4.6 F" width="1280" height="700">
       <figcaption class="mt-2 text-center" th:text="${model == 'BR'} ? 'Справочная схема Viking 4.6 F. Габариты версии BR указаны в таблице характеристик.' : 'Схема габаритов Viking 4.6 F'">
         Схема габаритов Viking 4.6 F
       </figcaption>
@@ -180,7 +180,7 @@
     <div class="my-3 py-3">
       <h3 class="h2">Комплектация «Расширенная»</h3>
 
-      <img src="/images/viking_4_6/photo20.png" class="package-photo my-3" width="1920" height="1080" alt="" loading="lazy">
+      <img src="/images/viking_4_6/photo20.webp" class="package-photo my-3" width="1920" height="1080" alt="" loading="lazy">
 
       <ul id="rich-package-list">
         <li id="rich-item1">
@@ -189,36 +189,36 @@
             <p>Морской алюминий 5083/АМг5 (алюминиево-магниевый сплав)</p>
             <p>Порошковая краска корпуса металлик</p>
             <p>Палубное покрытие – MariDeck</p>
-            <a href="/images/viking_4_6/f_pack/rp3.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp3.jpg" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp3.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp3.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Оригинальное каленое стекло в мощной алюминиевой раме</p>
-            <a href="/images/viking_4_6/f_pack/rp4.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/kal_st_r.png" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp4.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/kal_st_r.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Привальный планширь с Т-пазом</p>
-            <a href="/images/viking_4_6/f_pack/rp5.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp5.jpg" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp5.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp5.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Отделка бортов кокпита SYNTEC</p>
-            <a href="/images/viking_4_6/f_pack/rp6.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp6.jpg" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp6.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp6.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Кормовой трапик</p>
-            <a href="/images/viking_4_6/f_pack/rp7.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp7.jpg" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp7.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp7.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Осушительная система</p>
-            <a href="/images/viking_4_6/f_pack/rp9.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp9.JPG" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp9.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp9.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Покрытие ЭВА-премиум (6мм)</p>
-            <a href="/images/viking_4_6/f_pack/rp8.png">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp8.png" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp8.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp8.webp" alt="Характеристика 1" class="detail-photo">
             </a>
             <p>Рундуки</p>
-            <a href="/images/viking_4_6/f_pack/rp6.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rund_r.png" alt="Характеристика 1" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp6.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rund_r.webp" alt="Характеристика 1" class="detail-photo">
             </a>
           </details>
         </li>
@@ -227,12 +227,12 @@
           <details>
             <summary>Рулевое</summary>
             <p>Улучшенный рулевой штурвал</p>
-            <a href="/images/viking_4_6/f_pack/rp13.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp13.jpg" alt="Характеристика 2" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp13.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp13.webp" alt="Характеристика 2" class="detail-photo">
             </a>
             <p>Рулевая система: Редуктор, Трос</p>
-            <a href="/images/viking_4_6/f_pack/rp14.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp14.jpg" alt="Характеристика 2" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp14.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp14.webp" alt="Характеристика 2" class="detail-photo">
             </a>
           </details>
         </li>
@@ -241,24 +241,24 @@
           <details>
             <summary>Топливная система</summary>
             <p>Топливный бак 55 литров</p>
-            <a href="/images/viking_4_6/f_pack/rp15.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp15.jpg" alt="Характеристика 3" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp15.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp15.webp" alt="Характеристика 3" class="detail-photo">
             </a>
             <p>Датчик уровня топлива</p>
-            <a href="/images/viking_4_6/f_pack/rp16.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp16.jpg" alt="Характеристика 3" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp16.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp16.webp" alt="Характеристика 3" class="detail-photo">
             </a>
             <p>Указатель уровня топлива</p>
-            <a href="/images/viking_4_6/f_pack/rp17.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp17.jpg" alt="Характеристика 3" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp17.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp17.webp" alt="Характеристика 3" class="detail-photo">
             </a>
             <p>Топливный фильтр-сепаратор</p>
-            <a href="/images/viking_4_6/f_pack/rp22.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp22.jpg" alt="Характеристика 3" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp22.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp22.webp" alt="Характеристика 3" class="detail-photo">
             </a>
             <p>Заливная горловина из нержавеющей стали</p>
-            <a href="/images/viking_4_6/f_pack/rp10.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp10.JPG" alt="Характеристика 3" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp10.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp10.webp" alt="Характеристика 3" class="detail-photo">
             </a>
           </details>
         </li>
@@ -267,24 +267,24 @@
           <details>
             <summary>Система электропитания</summary>
             <p>Ходовые огни</p>
-            <a href="/images/viking_4_6/f_pack/rp11.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp11.jpg" alt="Характеристика 4" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp11.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp11.webp" alt="Характеристика 4" class="detail-photo">
             </a>
             <p>Клотиковый огонь</p>
-            <a href="/images/viking_4_6/f_pack/rp21.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp21.jpg" alt="Характеристика 4" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp21.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp21.webp" alt="Характеристика 4" class="detail-photo">
             </a>
             <p>Аккумуляторная батарея</p>
-            <a href="/images/viking_4_6/f_pack/rp12.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp12.jpg" alt="Характеристика 4" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp12.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp12.webp" alt="Характеристика 4" class="detail-photo">
             </a>
             <p>Кнопки панели управления: 6</p>
-            <a href="/images/viking_4_6/f_pack/rp20.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp20.JPG" alt="Характеристика 4" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp20.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp20.webp" alt="Характеристика 4" class="detail-photo">
             </a>
             <p>Розетки электропитания в т.ч. USB:</p>
-            <a href="/images/viking_4_6/f_pack/rp19.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp19.jpg" alt="Характеристика 4" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp19.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp19.webp" alt="Характеристика 4" class="detail-photo">
             </a>
           </details>
         </li>
@@ -293,16 +293,16 @@
           <details>
             <summary>Морская фурнитура</summary>
             <p>Швартовочные утки</p>
-            <a href="/images/viking_4_6/photo6.jpg">
-              <img loading="lazy" src="/images/viking_4_6/photo6.jpg" alt="Характеристика 5" class="detail-photo">
+            <a href="/images/viking_4_6/photo6.webp">
+              <img loading="lazy" src="/images/viking_4_6/photo6.webp" alt="Характеристика 5" class="detail-photo">
             </a>
             <p>Петли</p>
-            <a href="/images/viking_4_6/f_pack/rp23.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp23.JPG" alt="Характеристика 5" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp23.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp23.webp" alt="Характеристика 5" class="detail-photo">
             </a>
             <p>Замки</p>
-            <a href="/images/viking_4_6/f_pack/rp24.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp24.JPG" alt="Характеристика 5" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp24.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp24.webp" alt="Характеристика 5" class="detail-photo">
             </a>
           </details>
         </li>
@@ -310,8 +310,8 @@
         <li id="rich-item6">
           <details>
             <summary>Сидения</summary>
-            <a href="/images/viking_4_6/f_pack/rp25.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/sid_r.png" alt="Характеристика 6" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp25.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/sid_r.webp" alt="Характеристика 6" class="detail-photo">
             </a>
           </details>
         </li>
@@ -319,8 +319,8 @@
         <li id="rich-item7">
           <details>
             <summary>Мягкие накладки на рундук</summary>
-            <a href="/images/viking_4_6/f_pack/rp26.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp26.jpg" alt="Характеристика 7" class="detail-photo">
+            <a href="/images/viking_4_6/f_pack/rp26.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp26.webp" alt="Характеристика 7" class="detail-photo">
             </a>
           </details>
         </li>
@@ -336,7 +336,7 @@
     <div class="my-3 py-3">
       <h3 class="h2">Комплектация «Стандарт»</h3>
 
-      <img src="/images/viking_4_6/photo21.png" class="package-photo my-3" width="1920" height="1080" alt="" loading="lazy">
+      <img src="/images/viking_4_6/photo21.webp" class="package-photo my-3" width="1920" height="1080" alt="" loading="lazy">
 
       <ul id="poor-package-list">
         <li id="poor-item1">
@@ -347,36 +347,36 @@
             <p>Порошковая краска корпуса металлик</p>
 
             <p>Палубное покрытие – влагостойкая фанера 12 мм, защищенные торцы</p>
-            <a href="/images/viking_4_6/f_pack/pp3.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp3.jpg"
+            <a href="/images/viking_4_6/f_pack/pp3.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp3.webp"
                    alt="Палубное покрытие"
                    class="detail-photo">
             </a>
 
             <p>Оригинальное каленое стекло в мощной алюминиевой раме</p>
-            <a href="/images/viking_4_6/f_pack/rp4.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp4.jpg"
+            <a href="/images/viking_4_6/f_pack/rp4.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp4.webp"
                    alt="Каленое стекло"
                    class="detail-photo">
             </a>
 
             <p>Привальный планширь с Т-пазом</p>
-            <a href="/images/viking_4_6/f_pack/rp5.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp5.jpg"
+            <a href="/images/viking_4_6/f_pack/rp5.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp5.webp"
                    alt="Привальный планширь"
                    class="detail-photo">
             </a>
 
             <p>Отделка бортов кокпита карпетом</p>
-            <a href="/images/viking_4_6/f_pack/pp3.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp3.jpg"
+            <a href="/images/viking_4_6/f_pack/pp3.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp3.webp"
                    alt="Отделка кокпита"
                    class="detail-photo">
             </a>
 
             <p>Кормовой трапик</p>
-            <a href="/images/viking_4_6/f_pack/rp7.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp7.jpg"
+            <a href="/images/viking_4_6/f_pack/rp7.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp7.webp"
                    alt="Кормовой трапик"
                    class="detail-photo">
             </a>
@@ -384,22 +384,22 @@
             <p>Вентиляция</p>
 
             <p>Осушительная система</p>
-            <a href="/images/viking_4_6/f_pack/rp9.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp9.JPG"
+            <a href="/images/viking_4_6/f_pack/rp9.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp9.webp"
                    alt="Осушительная система"
                    class="detail-photo">
             </a>
 
             <p>Покрытие ЭВА (6мм)</p>
-            <a href="/images/viking_4_6/f_pack/rp8.png">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp8.png"
+            <a href="/images/viking_4_6/f_pack/rp8.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp8.webp"
                    alt="Покрытие ЭВА"
                    class="detail-photo">
             </a>
 
             <p>Рундуки</p>
-            <a href="/images/viking_4_6/f_pack/pp3.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp3.jpg"
+            <a href="/images/viking_4_6/f_pack/pp3.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp3.webp"
                    alt="Рундуки"
                    class="detail-photo">
             </a>
@@ -410,15 +410,15 @@
           <details>
             <summary>Рулевое</summary>
             <p>Рулевой штурвал пять спиц, нержавеющая сталь</p>
-            <a href="/images/viking_4_6/f_pack/pp7.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp7.jpg"
+            <a href="/images/viking_4_6/f_pack/pp7.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp7.webp"
                    alt="Штурвал"
                    class="detail-photo">
             </a>
 
             <p>Рулевая система: Редуктор, Трос</p>
-            <a href="/images/viking_4_6/f_pack/rp14.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp14.jpg"
+            <a href="/images/viking_4_6/f_pack/rp14.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp14.webp"
                    alt="Рулевая система"
                    class="detail-photo">
             </a>
@@ -428,36 +428,36 @@
           <details>
             <summary>Топливная система</summary>
             <p>Топливный бак 55 литров</p>
-            <a href="/images/viking_4_6/f_pack/rp15.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp15.jpg"
+            <a href="/images/viking_4_6/f_pack/rp15.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp15.webp"
                    alt="Топливный бак"
                    class="detail-photo">
             </a>
 
             <p>Датчик уровня топлива</p>
-            <a href="/images/viking_4_6/f_pack/rp16.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp16.jpg"
+            <a href="/images/viking_4_6/f_pack/rp16.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp16.webp"
                    alt="Датчик уровня топлива"
                    class="detail-photo">
             </a>
 
             <p>Указатель уровня топлива</p>
-            <a href="/images/viking_4_6/f_pack/rp17.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp17.jpg"
+            <a href="/images/viking_4_6/f_pack/rp17.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp17.webp"
                    alt="Указатель уровня топлива"
                    class="detail-photo">
             </a>
 
             <p>Топливный фильтр-сепаратор</p>
-            <a href="/images/viking_4_6/f_pack/rp22.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp22.jpg"
+            <a href="/images/viking_4_6/f_pack/rp22.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp22.webp"
                    alt="Топливный фильтр-сепаратор"
                    class="detail-photo">
             </a>
 
             <p>Заливная горловина из нержавеющей стали</p>
-            <a href="/images/viking_4_6/f_pack/rp10.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp10.JPG"
+            <a href="/images/viking_4_6/f_pack/rp10.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp10.webp"
                    alt="Заливная горловина"
                    class="detail-photo">
             </a>
@@ -469,36 +469,36 @@
             <summary>Система электропитания</summary>
 
             <p>Ходовые огни</p>
-            <a href="/images/viking_4_6/f_pack/pp11.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp11.JPG"
+            <a href="/images/viking_4_6/f_pack/pp11.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp11.webp"
                    alt="Ходовые огни"
                    class="detail-photo">
             </a>
 
             <p>Клотиковый огонь</p>
-            <a href="/images/viking_4_6/f_pack/rp21.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp21.jpg"
+            <a href="/images/viking_4_6/f_pack/rp21.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp21.webp"
                    alt="Клотиковый огонь"
                    class="detail-photo">
             </a>
 
             <p>Аккумуляторная батарея</p>
-            <a href="/images/viking_4_6/f_pack/rp12.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp12.jpg"
+            <a href="/images/viking_4_6/f_pack/rp12.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp12.webp"
                    alt="Аккумуляторная батарея"
                    class="detail-photo">
             </a>
 
             <p>Кнопки панели управления: 4</p>
-            <a href="/images/viking_4_6/f_pack/rp20.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp20.JPG"
+            <a href="/images/viking_4_6/f_pack/rp20.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp20.webp"
                    alt="Кнопки панели управления"
                    class="detail-photo">
             </a>
 
             <p>Розетки электропитания в т.ч. USB:</p>
-            <a href="/images/viking_4_6/f_pack/rp19.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp19.jpg"
+            <a href="/images/viking_4_6/f_pack/rp19.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp19.webp"
                    alt="Розетки электропитания"
                    class="detail-photo">
             </a>
@@ -510,22 +510,22 @@
             <summary>Морская фурнитура</summary>
 
             <p>Швартовочные утки</p>
-            <a href="/images/viking_4_6/f_pack/pp8.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp8.JPG"
+            <a href="/images/viking_4_6/f_pack/pp8.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp8.webp"
                       alt="Швартовочные утки"
                       class="detail-photo">
             </a>
 
             <p>Петли</p>
-            <a href="/images/viking_4_6/f_pack/pp9.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp9.jpg"
+            <a href="/images/viking_4_6/f_pack/pp9.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp9.webp"
                       alt="Петли"
                       class="detail-photo">
             </a>
 
             <p>Замки</p>
-            <a href="/images/viking_4_6/f_pack/rp24.JPG">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/rp24.JPG"
+            <a href="/images/viking_4_6/f_pack/rp24.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/rp24.webp"
                       alt="Замки"
                       class="detail-photo">
             </a>
@@ -536,8 +536,8 @@
         <li id="poor-item6">
           <details>
             <summary>Сидения</summary>
-            <a href="/images/viking_4_6/f_pack/pp10.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp10.jpg"
+            <a href="/images/viking_4_6/f_pack/pp10.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp10.webp"
                       alt="Сидения"
                       class="detail-photo">
             </a>
@@ -546,8 +546,8 @@
         <li id="poor-item7">
           <details>
             <summary>Мягкие накладки на рундук</summary>
-            <a href="/images/viking_4_6/f_pack/pp12.jpg">
-              <img loading="lazy" src="/images/viking_4_6/f_pack/pp12.jpg"
+            <a href="/images/viking_4_6/f_pack/pp12.webp">
+              <img loading="lazy" src="/images/viking_4_6/f_pack/pp12.webp"
                       alt="Мягкие накладки на рундук"
                       class="detail-photo">
             </a>
@@ -566,7 +566,7 @@
 <section class="container my-4" aria-labelledby="boat-gallery">
   <h2 id="boat-gallery">Фотографии лодок серии Viking 4.6</h2>
   <div class="row row-cols-1 row-cols-md-3 g-3">
-    <div class="col" th:each="photo, item : ${model == 'BR' ? {'gal1.png', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'gal16.png', 'photo6.jpg', 'gal15.png', 'gal14.png', 'gal13.png', 'gal12.png', 'gal11.png', 'gal10.png'} : {'gal1.png', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'photo5.jpg', 'photo6.jpg', 'photo7.jpg', 'photo8.jpg', 'photo9.jpg', 'photo10.jpg', 'photo11.jpg', 'photo12.jpg'}}">
+    <div class="col" th:each="photo, item : ${model == 'BR' ? {'gal1.webp', 'photo2.webp', 'photo3.webp', 'photo4.webp', 'gal16.webp', 'photo6.webp', 'gal15.webp', 'gal14.webp', 'gal13.webp', 'gal12.webp', 'gal11.webp', 'gal10.webp'} : {'gal1.webp', 'photo2.webp', 'photo3.webp', 'photo4.webp', 'photo5.webp', 'photo6.webp', 'photo7.webp', 'photo8.webp', 'photo9.webp', 'photo10.webp', 'photo11.webp', 'photo12.webp'}}">
       <a th:href="@{/images/viking_4_6/{file}(file=${photo})}">
         <img class="gallery-photo" th:src="@{/images/viking_4_6/{file}(file=${photo})}"
              th:alt="|Лодка серии Viking 4.6, фото ${item.count}|" loading="lazy">
@@ -591,15 +591,15 @@
     <div class="container footer-content">
         <div class="social-links">
             <a href="https://www.avito.ru/brands/i245326486/all?sellerId=fc10e405bd87eba527ce803827d7b806" target="_blank">
-                <img src="/images/avito_logo.png" alt="" width="60" height="40">
+                <img src="/images/avito_logo.webp" alt="" width="60" height="40">
                 Avito
             </a>
             <a href="https://www.youtube.com/@YamahaMoscow" target="_blank">
-                <img src="/images/youtube_logo.jpg" alt="" width="60" height="40">
+                <img src="/images/youtube_logo.webp" alt="" width="60" height="40">
                 YouTube
             </a>
             <a href="https://rutube.ru/channel/51949506/" target="_blank">
-                <img src="/images/rutube_logo.jpg" alt="" width="60" height="40">
+                <img src="/images/rutube_logo.webp" alt="" width="60" height="40">
                 RuTube
             </a>
         </div>
