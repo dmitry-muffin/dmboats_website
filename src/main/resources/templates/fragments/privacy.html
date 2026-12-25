@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<body>
+<nav th:fragment="footerLinks" class="container footer-legal" aria-label="Конфиденциальность">
+    <a href="/privacy.html">Политика обработки персональных данных</a>
+    <button type="button" data-cookie-settings>Настройки cookies</button>
+    <link rel="stylesheet" href="/css/privacy.css">
+    <script defer src="/js/cookie-preferences.js"></script>
+</nav>
+
+<div th:fragment="requestConsent" class="form-check">
+    <input class="form-check-input" type="checkbox" id="contactConsent" name="consentVersion"
+           th:value="${T(com.dmboats.dmboats_website.mail_service.ContactFormDto).CONSENT_VERSION}" required>
+    <label class="form-check-label" for="contactConsent">Я даю согласие на обработку персональных данных для ответа на заявку.</label>
+    <a href="/contact-consent.html" target="_blank" rel="noopener">Текст согласия (в новой вкладке)</a>
+</div>
+</body>
+</html>

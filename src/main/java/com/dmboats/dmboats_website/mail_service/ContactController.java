@@ -28,6 +28,10 @@ public class ContactController {
             return ResponseEntity.badRequest().body("Укажите телефон или email.");
         }
 
+        if (!ContactFormDto.CONSENT_VERSION.equals(contactForm.getConsentVersion())) {
+            return ResponseEntity.badRequest().body("Подтвердите согласие на обработку персональных данных.");
+        }
+
         try {
             emailService.sendEmail(contactForm);
             return ResponseEntity.ok("Заявка успешно отправлена!");

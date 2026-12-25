@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html lang="ru">
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
 <head>
     <title>Апарельные лодки для работы | DMBoats</title>
     <meta name="description" content="Морские и речные апарельные лодки DMBoats. Фотографии, видео и переход к моделям для рабочих задач.">
@@ -247,6 +247,7 @@
             <p>+7 (495) 66-434-66</p>
         </div>
     </div>
+    <th:block th:replace="~{fragments/privacy :: footerLinks}"></th:block>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>

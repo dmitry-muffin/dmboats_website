@@ -1,0 +1,67 @@
+.cookie-notice {
+    position: fixed;
+    inset: auto 1rem 1rem;
+    z-index: 1040;
+    max-width: 38rem;
+    max-height: calc(100dvh - 2rem);
+    overflow: auto;
+    margin-inline: auto;
+    padding: 1rem;
+    border-radius: .5rem;
+    background: #fff;
+    color: #212529;
+    box-shadow: 0 2px 16px #0004;
+}
+
+.cookie-notice button {
+    margin: .25rem .4rem .25rem 0;
+    padding: .5rem .75rem;
+    border: 1px solid currentColor;
+    border-radius: .25rem;
+    background: #fff;
+    color: #212529;
+    cursor: pointer;
+}
+
+.legal-page {
+    max-width: 52rem;
+    margin: 2rem auto;
+    padding-inline: 1rem;
+    font: 1rem/1.6 system-ui, sans-serif;
+}
+.footer-legal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .25rem 1.5rem;
+    margin-top: .75rem;
+    padding-top: .5rem;
+    border-top: 1px solid #ffffff36;
+    color: #e0e0e0;
+    font-size: .875rem;
+    text-align: center;
+}
+
+.footer-legal a,
+.footer-legal button {
+    padding: .5rem .25rem;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    text-decoration-color: #ffffff70;
+    text-underline-offset: .2em;
+}
+
+.footer-legal button {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.footer-legal a:hover,
+.footer-legal button:hover {
+    color: #fff;
+    text-decoration-color: currentColor;
+}
+

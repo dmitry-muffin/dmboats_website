@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html lang="ru">
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
 <head>
   <title>Апарельная морская лодка АМРЛ | DMBoats</title>
     <meta name="description" content="Страница апарельной морской лодки АМРЛ находится в разработке.">
@@ -181,6 +181,7 @@
       <p>+7 (495) 66-434-66</p>
     </div>
   </div>
+    <th:block th:replace="~{fragments/privacy :: footerLinks}"></th:block>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>

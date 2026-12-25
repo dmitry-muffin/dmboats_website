@@ -15,22 +15,9 @@
   <link rel="stylesheet" href="/css/boat-card.css">
   <link rel="stylesheet" href="/css/viking_4_6_detail.css">
 </head>
-<body>
+<body data-metrika>
 
-<script>
-   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-   m[i].l=1*new Date();
-   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
 
-   ym(103118019, "init", {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true
-   });
-</script>
-<noscript><img class="analytics-pixel" src="https://mc.yandex.ru/watch/103118019" width="1" height="1" alt=""></noscript>
 
 <header class="border-bottom">
     <nav class="container site-nav py-3" aria-label="Основная навигация">
@@ -162,6 +149,7 @@
             <label for="cityInput" class="form-label">Город</label>
             <input type="text" id="cityInput" name="city" maxlength="120" autocomplete="address-level2" class="form-control" placeholder="Ваш город">
           </div>
+            <th:block th:replace="~{fragments/privacy :: requestConsent}"></th:block>
         </form>
       </div>
       <div class="modal-footer">
@@ -608,6 +596,7 @@
             <p><a href="tel:+74956643466">+7 (495) 66-434-66</a></p>
         </div>
     </div>
+    <th:block th:replace="~{fragments/privacy :: footerLinks}"></th:block>
 </footer>
 
 <script src="/js/contact-form.js" defer></script>

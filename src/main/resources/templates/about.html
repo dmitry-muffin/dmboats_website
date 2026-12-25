@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html lang="ru">
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
 <head>
     <title>Контакты DMBoats — адрес, телефон и карта</title>
     <meta name="description" content="Контакты DMBoats для вопросов о лодках Viking: адрес, телефон, часы работы и карта проезда.">
@@ -131,24 +131,7 @@
     </style>
 </head>
 
-<body>
-
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript" >
-   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-   m[i].l=1*new Date();
-   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-
-   ym(103118019, "init", {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true
-   });
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/103118019" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+<body data-metrika>
 
 <header class="border-bottom">
     <div class="container d-flex align-items-center py-3">
@@ -194,6 +177,16 @@
 </div>
 
 <!-- Нижний блок -->
+<section class="container mb-4" aria-labelledby="company-details">
+    <h2 id="company-details">Реквизиты организаций</h2>
+    <p><strong>ООО «НПП „ЖЕСТ“»</strong> — оператор персональных данных заявок.
+        ИНН 5012014286, КПП 501201001, ОГРН 1025001549396.
+        Адрес: 143982, Московская область, г. Балашиха, мкр. Кучино, ул. Гидрогородок, д. 9.</p>
+    <p><strong>ООО «Верфь „ДМБОТ“»</strong>.
+        ИНН 5053056888, КПП 501201001, ОГРН 1185053020350.
+        Адрес: 143982, Московская область, г. Балашиха, мкр. Кучино, ул. Гидрогородок, д. 9, к. 1.</p>
+</section>
+
 <footer class="footer">
     <div class="container d-flex justify-content-between align-items-center">
         <!-- Левые плитки -->
@@ -217,6 +210,7 @@
             <p>+7 (495) 66-434-66</p>
         </div>
     </div>
+    <th:block th:replace="~{fragments/privacy :: footerLinks}"></th:block>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>

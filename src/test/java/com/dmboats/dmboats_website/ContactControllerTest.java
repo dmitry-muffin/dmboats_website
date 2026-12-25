@@ -33,6 +33,7 @@ class ContactControllerTest {
                   "service": "Test Service",
                   "name": "John Doe",
                   "phone": "123456789",
+                  "consentVersion": "v1",
                   "city": "Test City"
                 }
                 """;
@@ -68,13 +69,26 @@ class ContactControllerTest {
     }
 
     @Test
+    void rejectsRequestWithoutConsent() throws Exception {
+        mockMvc.perform(post("/api/contact")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {"service":"Viking 4.1","name":"Иван","email":"ivan@example.com"}
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(content().string("Подтвердите согласие на обработку персональных данных."));
+
+        verifyNoInteractions(emailService);
+    }
+
+    @Test
     void reportsMailFailureForValidEmailOnlyRequest() throws Exception {
         doThrow(new MailSendException("SMTP unavailable")).when(emailService).sendEmail(any());
 
         mockMvc.perform(post("/api/contact")
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("""
-                                {"service":"Viking 4.6BR","name":"Иван","email":"ivan@example.com"}
+                                {"service":"Viking 4.6BR","name":"Иван","email":"ivan@example.com","consentVersion":"v1"}
                                 """))
                 .andExpect(status().isServiceUnavailable())
                 .andExpect(content().string("Не удалось отправить заявку. Попробуйте позже."));

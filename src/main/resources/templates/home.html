@@ -1,7 +1,7 @@
 <!DOCTYPE HTML>
 <html lang="ru" xmlns:th="http://www.thymeleaf.org">
 <head>
-    <title>Лодки Viking 4.1 и 4.6 от DMBoats</title>
+    <title>Алюминиевые лодки с мотором | DMBoats</title>
     <meta name="description" content="Лодки Viking для рыбалки, отдыха и работы. Сравните Viking 4.1, Viking 4.6 F, Viking 4.6 BR и апарельные модели DMBoats.">
     <link rel="canonical" href="https://dmboat.ru/">
     <meta charset="UTF-8">
@@ -11,24 +11,8 @@
     <link rel="stylesheet" href="/css/site.css">
     <link rel="stylesheet" href="/css/home.css">
 </head>
-<body>
+<body data-metrika>
 
-<!-- Yandex.Metrika counter -->
-<script>
-   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-   m[i].l=1*new Date();
-   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-
-   ym(103118019, "init", {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true
-   });
-</script>
-<noscript><img class="analytics-pixel" src="https://mc.yandex.ru/watch/103118019" width="1" height="1" alt=""></noscript>
-<!-- /Yandex.Metrika counter -->
 <meta name="yandex-verification" content="a34a38534a672584" />
 
 <header class="border-bottom">
@@ -101,6 +85,7 @@
             <p><sup>*</sup>Цены не являются публичной офертой.</p>
         </div>
     </div>
+    <th:block th:replace="~{fragments/privacy :: footerLinks}"></th:block>
 </footer>
 
 </body>

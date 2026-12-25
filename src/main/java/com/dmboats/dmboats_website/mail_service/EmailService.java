@@ -9,6 +9,8 @@ import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 
+import java.time.Instant;
+
 @Service
 @RequiredArgsConstructor
 public class EmailService {
@@ -29,12 +31,15 @@ public class EmailService {
                     Телефон: %s
                     Email: %s
                     Город: %s
+                    Согласие на обработку данных: версия %s, принято %s (UTC)
                     """.formatted(
                     contactForm.getService(),
                     contactForm.getName(),
                     displayValue(contactForm.getPhone()),
                     displayValue(contactForm.getEmail()),
-                    displayValue(contactForm.getCity())
+                    displayValue(contactForm.getCity()),
+                    contactForm.getConsentVersion(),
+                    Instant.now()
             ));
             mailSender.send(mimeMessage);
         } catch (MessagingException exception) {

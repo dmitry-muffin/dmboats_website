@@ -9,6 +9,10 @@ import lombok.Data;
 @Data
 public class ContactFormDto {
 
+    public static final String CONSENT_VERSION = "v1";
+
+    private String consentVersion;
+
     @NotBlank(message = "Услуга обязательна")
     @Size(max = 160, message = "Выберите комплектацию")
     private String service;
