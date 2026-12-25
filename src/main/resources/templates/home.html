@@ -2,7 +2,7 @@
 <html lang="ru" xmlns:th="http://www.thymeleaf.org">
 <head>
     <title>Алюминиевые лодки с мотором | DMBoats</title>
-    <meta name="description" content="Лодки Viking для рыбалки, отдыха и работы. Сравните Viking 4.1, Viking 4.6 F, Viking 4.6 BR и апарельные модели DMBoats.">
+    <meta name="description" content="Лодки Viking для рыбалки, отдыха и работы. Сравните Viking 4.1, Viking 4.6 F, Viking 4.6 BR и апарельные модели DMBoats, Алюминиевые лодки с мотором">
     <link rel="canonical" href="https://dmboat.ru/">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -37,7 +37,29 @@
 <main>
     <section class="hero-section">
         <h1 class="h2">Лодки Viking от DMBoats в комплекте с мотором от <strong th:text="|${#numbers.formatInteger(viking46Prices.standardToyama, 1, 'WHITESPACE')} ₽|"></strong><sup>*</sup></h1>
-        <img src="/images/IMG_5466.webp" alt="Комплект лодка и мотор Viking" width="4873" height="3248">
+        <img src="/images/viking-home-1280.webp"
+             srcset="/images/viking-home-640.webp 640w, /images/viking-home-1280.webp 1280w,
+                     /images/viking-home-1920.webp 1920w, /images/viking-home-2560.webp 2560w"
+             sizes="(max-width: 1100px) calc(100vw - 20px), (max-width: 2600px) calc(100vw - 40px), 2560px"
+             alt="Моторные лодки Viking на воде" width="1280" height="853" fetchpriority="high">
+    </section>
+
+    <section class="container my-5" aria-labelledby="boat-models-title">
+        <h2 id="boat-models-title" class="text-center">Модели лодок Viking</h2>
+        <div class="row g-4">
+            <article class="col-md-4">
+                <h3 class="h5"><a href="/viking_4_1">Viking 4.1</a></h3>
+                <p>Компактная алюминиевая лодка с длиной корпуса 4,18 м.</p>
+            </article>
+            <article class="col-md-4">
+                <h3 class="h5"><a href="/viking_4_6_f">Viking 4.6 F</a></h3>
+                <p>Модель для рыбалки с открытой носовой палубой.</p>
+            </article>
+            <article class="col-md-4">
+                <h3 class="h5"><a href="/viking_4_6_br">Viking 4.6 BR</a></h3>
+                <p>Модель для отдыха на воде с пассажирскими местами в носу.</p>
+            </article>
+        </div>
     </section>
 
     <section class="features container my-5 text-center">
@@ -49,7 +71,7 @@
             </div>
             <div class="col">
                 <h3>Инновации</h3>
-                <p>Аллюминиевые лодки оригинальной конструкции</p>
+                <p>Алюминиевые лодки оригинальной конструкции</p>
             </div>
             <div class="col">
                 <h3>Качественное обслуживание</h3>

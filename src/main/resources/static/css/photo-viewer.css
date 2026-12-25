@@ -1,0 +1,19 @@
+#photo-viewer {
+    width: min(96vw, 1100px);
+    max-height: 94dvh;
+}
+
+#photo-viewer::backdrop {
+    background: rgb(0 0 0 / 80%);
+}
+
+#photo-viewer-image {
+    display: block;
+    width: 100%;
+    height: min(64dvh, 720px);
+    object-fit: contain;
+}
+
+[data-photo-gallery] a[href^="/images/"] img {
+    cursor: zoom-in;
+}

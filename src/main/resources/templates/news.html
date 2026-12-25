@@ -73,6 +73,7 @@
             text-align: center;
             margin-bottom: 30px;
         }
+
         .container my-4{
             border-radius: 5px;
         }
@@ -114,6 +115,7 @@
 
 
     </style>
+    <link rel="stylesheet" href="/css/photo-viewer.css">
 </head>
 <body>
 
@@ -140,7 +142,9 @@
 </header>
 
 <!-- Основной контент -->
-<div class="container-fluid gallery-section">
+<main data-photo-gallery>
+    <h1 class="container text-center my-4">Фото и видео лодок DMBoats</h1>
+<div class="container-fluid gallery-section" data-photo-group>
     <!-- Блок 1: Лодки Viking 4.6 -->
     <div class="gallery-title">
         <h2>Лодки Viking 4.6</h2>
@@ -171,40 +175,76 @@
     <div class="container my-4">
         <div class="row">
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo1.webp" class="img-fluid rounded" alt="Фотография 1">
+                <a href="/images/viking_4_6/photo1.webp">
+                    <img src="/images/viking_4_6/photo1-preview.webp" class="img-fluid rounded" alt="Две лодки Viking 4.6 с подвесными моторами, вид с кормы"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo2.webp" class="img-fluid rounded" alt="Фотография 2">
+                <a href="/images/viking_4_6/photo2.webp">
+                    <img src="/images/viking_4_6/photo2-preview.webp" class="img-fluid rounded" alt="Viking 4.6, компоновка палубы и кокпита"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo3.webp" class="img-fluid rounded" alt="Фотография 3">
+                <a href="/images/viking_4_6/photo3.webp">
+                    <img src="/images/viking_4_6/photo3-preview.webp" class="img-fluid rounded" alt="Viking 4.6, вид сбоку на корпус и подвесной мотор"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo4.webp" class="img-fluid rounded" alt="Фотография 4">
+                <a href="/images/viking_4_6/photo4.webp">
+                    <img src="/images/viking_4_6/photo4-preview.webp" class="img-fluid rounded" alt="Viking 4.6, вид сбоку на двухконсольную лодку"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo5.webp" class="img-fluid rounded" alt="Фотография 5">
+                <a href="/images/viking_4_6/photo5.webp">
+                    <img src="/images/viking_4_6/photo5-preview.webp" class="img-fluid rounded" alt="Кормовые площадки и подвесной мотор Viking 4.6"
+                         width="640" height="425" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo6.webp" class="img-fluid rounded" alt="Фотография 6">
+                <a href="/images/viking_4_6/photo6.webp">
+                    <img src="/images/viking_4_6/photo6-preview.webp" class="img-fluid rounded" alt="Швартовочная утка на борту Viking 4.6"
+                         width="640" height="427" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo7.webp" class="img-fluid rounded" alt="Фотография 7">
+                <a href="/images/viking_4_6/photo7.webp">
+                    <img src="/images/viking_4_6/photo7-preview.webp" class="img-fluid rounded" alt="Носовая палуба Viking 4.6 с открытым люком"
+                         width="640" height="421" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo8.webp" class="img-fluid rounded" alt="Фотография 8">
+                <a href="/images/viking_4_6/photo8.webp">
+                    <img src="/images/viking_4_6/photo8-preview.webp" class="img-fluid rounded" alt="Ступени в кокпите Viking 4.6"
+                         width="640" height="427" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo9.webp" class="img-fluid rounded" alt="Фотография 9">
+                <a href="/images/viking_4_6/photo9.webp">
+                    <img src="/images/viking_4_6/photo9-preview.webp" class="img-fluid rounded" alt="Ветровое стекло и проход между консолями Viking 4.6"
+                         width="640" height="427" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo10.webp" class="img-fluid rounded" alt="Фотография 10">
+                <a href="/images/viking_4_6/photo10.webp">
+                    <img src="/images/viking_4_6/photo10-preview.webp" class="img-fluid rounded" alt="Кормовой отсек Viking 4.6 с открытой крышкой"
+                         width="640" height="422" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo11.webp" class="img-fluid rounded" alt="Фотография 11">
+                <a href="/images/viking_4_6/photo11.webp">
+                    <img src="/images/viking_4_6/photo11-preview.webp" class="img-fluid rounded" alt="Левая консоль и ветровое стекло Viking 4.6"
+                         width="640" height="421" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_6/photo12.webp" class="img-fluid rounded" alt="Фотография 12">
+                <a href="/images/viking_4_6/photo12.webp">
+                    <img src="/images/viking_4_6/photo12-preview.webp" class="img-fluid rounded" alt="Кокпит Viking 4.6 с двумя креслами и постом управления"
+                         width="640" height="427" loading="lazy" decoding="async">
+                </a>
             </div>
         </div>
     </div>
@@ -213,19 +253,19 @@
     <div class="container my-4">
         <div class="row">
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/21be4dda1ec1b837eb4459a3d098ff6e/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео о Viking 4.6 — 1" width="100%" height="315" src="https://rutube.ru/play/embed/21be4dda1ec1b837eb4459a3d098ff6e/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/9aee35d1eeaa2622cea3e6bed18303cc/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео о Viking 4.6 — 2" width="100%" height="315" src="https://rutube.ru/play/embed/9aee35d1eeaa2622cea3e6bed18303cc/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/e4db706d8f5aa6ab6a58904f5a922ca5/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео о Viking 4.6 — 3" width="100%" height="315" src="https://rutube.ru/play/embed/e4db706d8f5aa6ab6a58904f5a922ca5/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
         </div>
     </div>
 </div>
 
-<div class="container-fluid gallery-section">
+<div class="container-fluid gallery-section" data-photo-group>
     <!-- Блок 2: Апарельные лодки -->
     <div class="gallery-title">
         <h2>Лодки Viking 4.1</h2>
@@ -235,34 +275,64 @@
     <div class="container my-4">
         <div class="row">
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_1.webp" class="img-fluid rounded" alt="Фотография 1">
+                <a href="/images/viking_4_1/41_1.webp">
+                    <img src="/images/viking_4_1/41_1-preview.webp" class="img-fluid rounded" alt="Viking 4.1 с подвесным мотором на реке"
+                         width="640" height="340" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_2.webp" class="img-fluid rounded" alt="Фотография 2">
+                <a href="/images/viking_4_1/41_2.webp">
+                    <img src="/images/viking_4_1/41_2-preview.webp" class="img-fluid rounded" alt="Синяя лодка Viking 4.1 на воде"
+                         width="640" height="359" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_8.webp" class="img-fluid rounded" alt="Фотография 3">
+                <a href="/images/viking_4_1/41_8.webp">
+                    <img src="/images/viking_4_1/41_8-preview.webp" class="img-fluid rounded" alt="Viking 4.1, вид сверху под углом"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_4.webp" class="img-fluid rounded" alt="Фотография 4">
+                <a href="/images/viking_4_1/41_4.webp">
+                    <img src="/images/viking_4_1/41_4-preview.webp" class="img-fluid rounded" alt="Открытый рундук в носовой части Viking 4.1"
+                         width="640" height="473" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_5.webp" class="img-fluid rounded" alt="Фотография 1">
+                <a href="/images/viking_4_1/41_5.webp">
+                    <img src="/images/viking_4_1/41_5-preview.webp" class="img-fluid rounded" alt="Носовая часть кокпита Viking 4.1"
+                         width="640" height="487" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_6.webp" class="img-fluid rounded" alt="Фотография 2">
+                <a href="/images/viking_4_1/41_6.webp">
+                    <img src="/images/viking_4_1/41_6-preview.webp" class="img-fluid rounded" alt="Синяя лодка Viking 4.1 на прицепе"
+                         width="639" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_7.webp" class="img-fluid rounded" alt="Фотография 3">
+                <a href="/images/viking_4_1/41_7.webp">
+                    <img src="/images/viking_4_1/41_7-preview.webp" class="img-fluid rounded" alt="Viking 4.1, компоновка корпуса сверху"
+                         width="640" height="280" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_3.webp" class="img-fluid rounded" alt="Фотография 4">
+                <a href="/images/viking_4_1/41_3.webp">
+                    <img src="/images/viking_4_1/41_3-preview.webp" class="img-fluid rounded" alt="Палуба и планширь Viking 4.1"
+                         width="640" height="568" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_9.webp" class="img-fluid rounded" alt="Фотография 3">
+                <a href="/images/viking_4_1/41_9.webp">
+                    <img src="/images/viking_4_1/41_9-preview.webp" class="img-fluid rounded" alt="Оранжевая лодка Viking 4.1 идёт по реке, вид с носа"
+                         width="640" height="480" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/viking_4_1/41_10.webp" class="img-fluid rounded" alt="Фотография 4">
+                <a href="/images/viking_4_1/41_10.webp">
+                    <img src="/images/viking_4_1/41_10-preview.webp" class="img-fluid rounded" alt="Оранжевая лодка Viking 4.1 на реке, вид сбоку"
+                         width="640" height="480" loading="lazy" decoding="async">
+                </a>
             </div>
         </div>
     </div>
@@ -271,16 +341,16 @@
         <div class="row">
 
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/f9d3ad5472a2cf3519334a4b563b4156/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 10px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео о Viking 4.1 — 1" width="100%" height="315" src="https://rutube.ru/play/embed/f9d3ad5472a2cf3519334a4b563b4156/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 10px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/0446b36babcfe76a09ad1007bdb38538/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 10px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео о Viking 4.1 — 2" width="100%" height="315" src="https://rutube.ru/play/embed/0446b36babcfe76a09ad1007bdb38538/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 10px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
         </div>
     </div>
 
 </div>
-<div class="container-fluid gallery-section">
+<div class="container-fluid gallery-section" data-photo-group>
     <!-- Блок 2: Апарельные лодки -->
     <div class="gallery-title">
         <h2>Апарельные Лодки</h2>
@@ -290,16 +360,28 @@
     <div class="container my-4">
         <div class="row">
             <div class="col-md-4 mb-3">
-                <img src="/images/aparel/photo1.webp" class="img-fluid rounded" alt="Фотография 1">
+                <a href="/images/aparel/photo1.webp">
+                    <img src="/images/aparel/photo1-preview.webp" class="img-fluid rounded" alt="Апарельная лодка ДМБ с оранжевым бортом в цехе"
+                         width="640" height="640" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/aparel/photo2.webp" class="img-fluid rounded" alt="Фотография 2">
+                <a href="/images/aparel/photo2.webp">
+                    <img src="/images/aparel/photo2-preview.webp" class="img-fluid rounded" alt="Морская апарельная лодка ДМБ АМРЛ у цеха"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/aparel/photo3.webp" class="img-fluid rounded" alt="Фотография 3">
+                <a href="/images/aparel/photo3.webp">
+                    <img src="/images/aparel/photo3-preview.webp" class="img-fluid rounded" alt="Речная апарельная лодка ДМБ АРРЛ на прицепе"
+                         width="640" height="360" loading="lazy" decoding="async">
+                </a>
             </div>
             <div class="col-md-4 mb-3">
-                <img src="/images/aparel/photo4.webp" class="img-fluid rounded" alt="Фотография 4">
+                <a href="/images/aparel/photo4.webp">
+                    <img src="/images/aparel/photo4-preview.webp" class="img-fluid rounded" alt="Апарельная лодка ДМБ с опущенной носовой аппарелью"
+                         width="640" height="640" loading="lazy" decoding="async">
+                </a>
             </div>
         </div>
     </div>
@@ -307,14 +389,14 @@
     <div class="container my-4">
         <div class="row">
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/0a66bb476100af8ca7dd2fec2933c927/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 10px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео об апарельной лодке ДМБ" width="100%" height="315" src="https://rutube.ru/play/embed/0a66bb476100af8ca7dd2fec2933c927/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 10px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
         </div>
     </div>
 
 </div>
 
-<div class="container-fluid gallery-section">
+<div class="container-fluid gallery-section" data-photo-group>
     <!-- Блок 2: Апарельные лодки -->
     <div class="gallery-title">
         <h2>Не только Лодки</h2>
@@ -323,15 +405,17 @@
     <div class="container my-4">
         <div class="row">
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/217523955c4171f04072bfe80f5c6dc2/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео DMBoats — 1" width="100%" height="315" src="https://rutube.ru/play/embed/217523955c4171f04072bfe80f5c6dc2/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
             <div class="col-md-6 mb-3">
-                <iframe width="100%" height="315" src="https://rutube.ru/play/embed/d8577c1c9deb176ba110f72d5b2733ea/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                <iframe loading="lazy" title="Видео DMBoats — 2" width="100%" height="315" src="https://rutube.ru/play/embed/d8577c1c9deb176ba110f72d5b2733ea/" frameBorder="0" allow="clipboard-write; autoplay" style="border-radius: 5px" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
             </div>
         </div>
     </div>
 
 </div>
+</main>
+<th:block th:replace="~{fragments/photo-viewer :: viewer}"></th:block>
 <footer class="footer">
     <div class="container d-flex justify-content-between align-items-center">
         <!-- Левые плитки -->

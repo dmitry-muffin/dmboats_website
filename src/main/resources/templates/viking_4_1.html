@@ -303,6 +303,7 @@
         }
 
     </style>
+    <link rel="stylesheet" href="/css/photo-viewer.css">
 </head>
 <body data-metrika>
 <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>-->
@@ -331,26 +332,34 @@
     </div>
 </header>
 
-<main itemscope itemtype="https://schema.org/Product">
+<main data-photo-gallery itemscope itemtype="https://schema.org/Product">
     <link itemprop="url" href="https://dmboat.ru/viking_4_1">
 <div class="container-fluid main-container py-5">
 
     <!-- Левая часть: карусель и фото -->
     <div class="left-container">
         <!-- Карусель -->
-        <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div id="photoCarousel" data-photo-group class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="/images/viking_4_1/41_8.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 1">
+                    <a href="/images/viking_4_1/41_8.webp">
+                        <img src="/images/viking_4_1/41_8.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 1">
+                    </a>
                 </div>
                 <div class="carousel-item">
-                    <img src="/images/viking_4_1/41_1.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 2">
+                    <a href="/images/viking_4_1/41_1.webp">
+                        <img src="/images/viking_4_1/41_1.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 2">
+                    </a>
                 </div>
                 <div class="carousel-item">
-                    <img src="/images/viking_4_1/41_2.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 3">
+                    <a href="/images/viking_4_1/41_2.webp">
+                        <img src="/images/viking_4_1/41_2.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 3">
+                    </a>
                 </div>
                 <div class="carousel-item">
-                    <img src="/images/viking_4_1/41_6.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 4">
+                    <a href="/images/viking_4_1/41_6.webp">
+                        <img src="/images/viking_4_1/41_6.webp" class="d-block w-100" alt="Лодка Viking 4.1, вид 4">
+                    </a>
                 </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
@@ -361,9 +370,11 @@
             </button>
         </div>
 
-        <figure class="photo-block">
-            <img src="/images/viking_4_1/41_7.webp" alt="Вид лодки Viking 4.1 сверху"
-                 width="826" height="361" class="img-fluid">
+        <figure class="photo-block" data-photo-group>
+            <a href="/images/viking_4_1/41_7.webp">
+                <img src="/images/viking_4_1/41_7.webp" alt="Вид лодки Viking 4.1 сверху"
+                     width="826" height="361" class="img-fluid">
+            </a>
             <figcaption class="text-center">
                 Габариты Viking 4.1: длина 4,45 м, ширина 1,77 м. Длина корпуса 4,18 м.
             </figcaption>
@@ -492,7 +503,7 @@
         можно через форму заявки или в <a href="/about">отделе продаж</a>.</p>
 </section>
 
-<section class="container my-4" aria-labelledby="boat-gallery">
+<section class="container my-4" aria-labelledby="boat-gallery" data-photo-group>
     <h2 id="boat-gallery">Фотографии Viking 4.1</h2>
     <div class="row">
         <div class="col-md-4 mb-3">
@@ -603,6 +614,7 @@
 </div>
 
 </main>
+<th:block th:replace="~{fragments/photo-viewer :: viewer}"></th:block>
 
 <!-- Нижний блок -->
 <footer class="footer">
